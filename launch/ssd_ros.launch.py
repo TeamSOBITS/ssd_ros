@@ -141,10 +141,10 @@ def generate_launch_description():
     positioning_detection_mode = LaunchConfiguration("positioning_detection_mode")
     positioning_detection_mode_cmd = DeclareLaunchArgument(
         "positioning_detection_mode",
-        description="Detection mode for 3D positioning",
+        description="Detection mode for 3D positioning: point_cloud, depth_image, point_cloud_fast or depth_image_fast",
         # default_value="point_cloud",
         # default_value="depth_image",
-        default_value="fast_point",
+        default_value="point_cloud_fast",
     )
 
     ssd_ros_node_cmd = Node(
